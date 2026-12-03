@@ -16,14 +16,14 @@ Goal: move every page of the old website ([womencodingcommunity.com](https://www
 
 ## Sections, in order
 
-| # | Section | Frontend milestone | Epic issue |
+| # | Section | Frontend milestone | Epic / issues |
 |---|---|---|---|
-| 0 | Shared foundations (Hero, Section, PageLayout) | Website: Stability | #319, #37, #338 |
-| 1 | Landing page | Page: Landing Page | (milestone) |
-| 2 | Programmes | 2 - Pages: Programmes | **#346** |
-| 3 | About Us | 3 - Pages: About Us | **#353** |
-| 4 | Events | 4 - Pages: Events | *to be created* |
-| 5 | Blog, Jobs, others | 5 - Pages: Blog | *to be created* |
+| 0 | Shared foundations (Hero, Section, PageLayout) | [Website: Stability](https://github.com/Women-Coding-Community/wcc-frontend/milestone/9) | [FE #319](https://github.com/Women-Coding-Community/wcc-frontend/issues/319), [FE #37](https://github.com/Women-Coding-Community/wcc-frontend/issues/37), [FE #338](https://github.com/Women-Coding-Community/wcc-frontend/issues/338) |
+| 1 | Landing page | [Page: Landing Page](https://github.com/Women-Coding-Community/wcc-frontend/milestone/4) | [milestone](https://github.com/Women-Coding-Community/wcc-frontend/milestone/4) |
+| 2 | Programmes | [2 - Pages: Programmes](https://github.com/Women-Coding-Community/wcc-frontend/milestone/6) | **[FE #346](https://github.com/Women-Coding-Community/wcc-frontend/issues/346)** |
+| 3 | About Us | [3 - Pages: About Us](https://github.com/Women-Coding-Community/wcc-frontend/milestone/5) | **[FE #353](https://github.com/Women-Coding-Community/wcc-frontend/issues/353)** |
+| 4 | Events | [4 - Pages: Events](https://github.com/Women-Coding-Community/wcc-frontend/milestone/7) | *to be created* |
+| 5 | Blog, Jobs, others | [5 - Pages: Blog](https://github.com/Women-Coding-Community/wcc-frontend/milestone/8) | *to be created* |
 
 ## Page mapping
 
@@ -31,38 +31,38 @@ Goal: move every page of the old website ([womencodingcommunity.com](https://www
 |---|---|---|---|
 | Home | `/` | `landingPage`, `footer` | |
 | Mentorship (8 pages) | `/mentorship/*` | `mentorship/*` | migrated |
-| Programmes menu | `/programmes` | `programmes` | #339 |
-| Book Club | `/programmes/book-club` | `program?type=BOOK_CLUB` | #340 |
-| Writing Club | `/programmes/write-club` | `program?type=WRITING_CLUB` | #341 |
-| Coding Club | `/programmes/coding-club` | `program?type=CODING_CLUB` | #342 |
-| Interview Preparation | `/programmes/interview-prep` | `program?type=INTERVIEW_PREP` | #343 |
-| Speaking Club | `/programmes/speaking-club` | `program?type=SPEAKING_CLUB` | #344 |
-| Machine Learning | `/programmes/machine-learning` *(new route)* | `program?type=MACHINE_LEARNING` | #345 |
-| About Us | `/about-us` | `about` | #46 |
+| Programmes menu | `/programmes` | `programmes` | [FE #339](https://github.com/Women-Coding-Community/wcc-frontend/issues/339) |
+| Book Club | `/programmes/book-club` | `program?type=BOOK_CLUB` | [FE #340](https://github.com/Women-Coding-Community/wcc-frontend/issues/340) |
+| Writing Club | `/programmes/write-club` | `program?type=WRITING_CLUB` | [FE #341](https://github.com/Women-Coding-Community/wcc-frontend/issues/341) |
+| Coding Club | `/programmes/coding-club` | `program?type=CODING_CLUB` | [FE #342](https://github.com/Women-Coding-Community/wcc-frontend/issues/342) |
+| Interview Preparation | `/programmes/interview-prep` | `program?type=INTERVIEW_PREP` | [FE #343](https://github.com/Women-Coding-Community/wcc-frontend/issues/343) |
+| Speaking Club | `/programmes/speaking-club` | `program?type=SPEAKING_CLUB` | [FE #344](https://github.com/Women-Coding-Community/wcc-frontend/issues/344) |
+| Machine Learning | `/programmes/machine-learning` *(new route)* | `program?type=MACHINE_LEARNING` | [FE #345](https://github.com/Women-Coding-Community/wcc-frontend/issues/345) |
+| About Us | `/about-us` | `about` | [FE #46](https://github.com/Women-Coding-Community/wcc-frontend/issues/46) |
 | Team | `/about-us/team` | `team` | migrated |
-| Collaborators | `/about-us/team/collaborators` | `collaborators` | #349 |
-| Code of Conduct | `/about-us/code-of-conduct` | `code-of-conduct` | #347 |
-| Partners | `/about-us/partners` | `partners` | #348 |
-| Volunteer | `/about-us/volunteer` | `volunteer` *(new)*: backend #841 | #350 |
-| Celebrate Her | `/about-us/celebrate-her` | `celebrateHer` | #300 (new, not on old site) |
+| Collaborators | `/about-us/team/collaborators` | `collaborators` | [FE #349](https://github.com/Women-Coding-Community/wcc-frontend/issues/349) |
+| Code of Conduct | `/about-us/code-of-conduct` | `code-of-conduct` | [FE #347](https://github.com/Women-Coding-Community/wcc-frontend/issues/347) |
+| Partners | `/about-us/partners` | `partners` | [FE #348](https://github.com/Women-Coding-Community/wcc-frontend/issues/348) |
+| Volunteer | `/about-us/volunteer` | `volunteer` *(new)*: [BE #841](https://github.com/Women-Coding-Community/wcc-backend/issues/841) | [FE #350](https://github.com/Women-Coding-Community/wcc-frontend/issues/350) |
+| Celebrate Her | `/about-us/celebrate-her` | `celebrateHer` | [FE #300](https://github.com/Women-Coding-Community/wcc-frontend/issues/300) (new, not on old site) |
 | Events | `/events` | `events`, `events/filters` | |
-| Blog (+5 category pages, 30 posts) | — | *missing*: backend #85, #86, #90 | |
-| Jobs | — | *missing*: backend #787 | |
+| Blog (+5 category pages, 30 posts) | — | *missing*: [BE #85](https://github.com/Women-Coding-Community/wcc-backend/issues/85), [BE #86](https://github.com/Women-Coding-Community/wcc-backend/issues/86), [BE #90](https://github.com/Women-Coding-Community/wcc-backend/issues/90) | |
+| Jobs | — | *missing*: [BE #787](https://github.com/Women-Coding-Community/wcc-backend/issues/787) | |
 | `verify.html` | — | — | decision needed |
 
-All programme pages depend on backend **wcc-backend#837** (file fallback). Until it's merged, `program?type=` returns 404 on an empty database.
+All programme pages depend on **[BE #837](https://github.com/Women-Coding-Community/wcc-backend/issues/837)** (file fallback). Until it's merged, `program?type=` returns 404 on an empty database.
 
 ### Not part of the migration
 
 New features with placeholder routes in the frontend, tracked separately:
-- Become a Partner: `/about-us/partners/become-a-partner` (frontend #351; backend #775, #776, #777; board Epic `Website: Partership`)
-- Donate: `/about-us/donate` (frontend #352; backend #91; board Epic `Website: Partership`)
+- Become a Partner: `/about-us/partners/become-a-partner` ([FE #351](https://github.com/Women-Coding-Community/wcc-frontend/issues/351); [BE #775](https://github.com/Women-Coding-Community/wcc-backend/issues/775), [BE #776](https://github.com/Women-Coding-Community/wcc-backend/issues/776), [BE #777](https://github.com/Women-Coding-Community/wcc-backend/issues/777); board Epic `Website: Partership`)
+- Donate: `/about-us/donate` ([FE #352](https://github.com/Women-Coding-Community/wcc-frontend/issues/352); [BE #91](https://github.com/Women-Coding-Community/wcc-backend/issues/91); board Epic `Website: Partership`)
 
 ## Definition of Done for a page
 
 - Uses `getServerSideProps` + `fetchData(...)` (example: `src/pages/about-us/team/index.tsx`)
 - Falls back to static JSON when the backend is unreachable: never a 500 page
-- Breadcrumbs, title and Hero match Figma (shared `PageLayout`, #338)
+- Breadcrumbs, title and Hero match Figma (shared `PageLayout`, [FE #338](https://github.com/Women-Coding-Community/wcc-frontend/issues/338))
 - Jest tests with mock API data and with the fallback
 - Works on mobile
 - Compared with the old website page; any missing content is noted in the issue

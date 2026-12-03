@@ -1,6 +1,6 @@
 # Website Migration: old website → wcc-frontend
 
-Goal: move every page of the old website ([womencodingcommunity.com](https://www.womencodingcommunity.com), repo `WomenCodingCommunity.github.io`) to the new frontend, so the old repository can be archived.
+Goal: move every page of the old website ([womencodingcommunity.com](https://www.womencodingcommunity.com), repo https://github.com/Women-Coding-Community/WomenCodingCommunity.github.io) to the new frontend, so the old repository can be archived.
 
 ## Where to find what
 

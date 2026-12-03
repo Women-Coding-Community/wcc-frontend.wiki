@@ -43,16 +43,20 @@ Goal: move every page of the old website ([womencodingcommunity.com](https://www
 | Collaborators | `/about-us/team/collaborators` | `collaborators` | #349 |
 | Code of Conduct | `/about-us/code-of-conduct` | `code-of-conduct` | #347 |
 | Partners | `/about-us/partners` | `partners` | #348 |
-| Become a Partner | `/about-us/partners/become-a-partner` | *missing*: backend #775, #776, #777 | #351 (new, not on old site) |
 | Volunteer | `/about-us/volunteer` | `volunteer` *(new)*: backend #841 | #350 |
 | Celebrate Her | `/about-us/celebrate-her` | `celebrateHer` | #300 (new, not on old site) |
-| Donate | `/about-us/donate` | *missing*: backend #91 | #352 (new, not on old site) |
 | Events | `/events` | `events`, `events/filters` | |
 | Blog (+5 category pages, 30 posts) | — | *missing*: backend #85, #86, #90 | |
 | Jobs | — | *missing*: backend #787 | |
 | `verify.html` | — | — | decision needed |
 
 All programme pages depend on backend **wcc-backend#837** (file fallback). Until it's merged, `program?type=` returns 404 on an empty database.
+
+### Not part of the migration
+
+New features with placeholder routes in the frontend, tracked separately:
+- Become a Partner: `/about-us/partners/become-a-partner` (frontend #351; backend #775, #776, #777; board Epic `Website: Partership`)
+- Donate: `/about-us/donate` (frontend #352; backend #91)
 
 ## Definition of Done for a page
 
@@ -74,6 +78,4 @@ All programme pages depend on backend **wcc-backend#837** (file fallback). Until
 
 - **CV Clinic, Mock Interview, Leetcode:** the backend has content for these but the old site doesn't. Separate pages, or part of Interview Preparation?
 - **`verify.html`:** what is it used for, and does it need migrating?
-- **Donate and Become a Partner:** these don't exist on the old site. Are they required before archiving it, or can they come later?
 - **Blog:** where do the 30 existing posts live (CMS database, markdown in repo, external platform)?
-- **Backend #499** (list all programmes): `GET /api/cms/v1/programmes` already exists. Can it be closed?

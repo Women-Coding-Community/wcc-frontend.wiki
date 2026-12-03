@@ -27,10 +27,12 @@ Goal: move every page of the old website ([womencodingcommunity.com](https://www
 
 ## Page mapping
 
+> The navigation menu (`src/utils/staticContent.ts`) still links Home, Programmes, Events, Blog and About Us to the old website. Only Mentorship uses the new routes.
+
 | Old site page | New route | Backend endpoint (`/api/cms/v1`) | Notes |
 |---|---|---|---|
 | Home | `/` | `landingPage`, `footer` | |
-| Mentorship (8 pages) | `/mentorship/*` | `mentorship/*` | migrated |
+| Mentorship (8 pages) | `/mentorship/*` | `mentorship/*` | migrated (menu uses the new routes) |
 | Programmes menu | `/programmes` | `programmes` | [FE #339](https://github.com/Women-Coding-Community/wcc-frontend/issues/339) |
 | Book Club | `/programmes/book-club` | `program?type=BOOK_CLUB` | [FE #340](https://github.com/Women-Coding-Community/wcc-frontend/issues/340) |
 | Writing Club | `/programmes/write-club` | `program?type=WRITING_CLUB` | [FE #341](https://github.com/Women-Coding-Community/wcc-frontend/issues/341) |
@@ -39,7 +41,7 @@ Goal: move every page of the old website ([womencodingcommunity.com](https://www
 | Speaking Club | `/programmes/speaking-club` | `program?type=SPEAKING_CLUB` | [FE #344](https://github.com/Women-Coding-Community/wcc-frontend/issues/344) |
 | Machine Learning | `/programmes/machine-learning` *(new route)* | `program?type=MACHINE_LEARNING` | [FE #345](https://github.com/Women-Coding-Community/wcc-frontend/issues/345) |
 | About Us | `/about-us` | `about` | [FE #46](https://github.com/Women-Coding-Community/wcc-frontend/issues/46) |
-| Team | `/about-us/team` | `team` | migrated |
+| Team | `/about-us/team` | `team` | page exists (cards only, no hero/breadcrumbs); **menu still links to the old site** |
 | Collaborators | `/about-us/team/collaborators` | `collaborators` | [FE #349](https://github.com/Women-Coding-Community/wcc-frontend/issues/349) |
 | Code of Conduct | `/about-us/code-of-conduct` | `code-of-conduct` | [FE #347](https://github.com/Women-Coding-Community/wcc-frontend/issues/347) |
 | Partners | `/about-us/partners` | `partners` | [FE #348](https://github.com/Women-Coding-Community/wcc-frontend/issues/348) |
@@ -66,6 +68,7 @@ New features with placeholder routes in the frontend, tracked separately:
 - Jest tests with mock API data and with the fallback
 - Works on mobile
 - Compared with the old website page; any missing content is noted in the issue
+- **Menu link switched** from the old website to the new route in `src/utils/staticContent.ts` (`headerSetup`). A page only counts as migrated once the menu points to it.
 
 ## How to add work
 

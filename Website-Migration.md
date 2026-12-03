@@ -21,7 +21,7 @@ Goal: move every page of the old website ([womencodingcommunity.com](https://www
 | 0 | Shared foundations (Hero, Section, PageLayout) | Website: Stability | #319, #37, #338 |
 | 1 | Landing page | Page: Landing Page | (milestone) |
 | 2 | Programmes | 2 - Pages: Programmes | **#346** |
-| 3 | About Us | 3 - Pages: About Us | *to be created* |
+| 3 | About Us | 3 - Pages: About Us | **#353** |
 | 4 | Events | 4 - Pages: Events | *to be created* |
 | 5 | Blog, Jobs, others | 5 - Pages: Blog | *to be created* |
 
@@ -40,13 +40,13 @@ Goal: move every page of the old website ([womencodingcommunity.com](https://www
 | Machine Learning | `/programmes/machine-learning` *(new route)* | `program?type=MACHINE_LEARNING` | #345 |
 | About Us | `/about-us` | `about` | #46 |
 | Team | `/about-us/team` | `team` | migrated |
-| Collaborators | `/about-us/team/collaborators` | `collaborators` | |
-| Code of Conduct | `/about-us/code-of-conduct` | `code-of-conduct` | |
-| Partners | `/about-us/partners` | `partners` | |
-| Become a Partner | `/about-us/partners/become-a-partner` | *missing*: backend #775, #776, #777 | |
-| Volunteer | `/about-us/volunteer` | *missing*: needs backend issue | |
-| Celebrate Her | `/about-us/celebrate-her` | `celebrateHer` | #300 |
-| Donate | `/about-us/donate` | *missing*: backend #91 | |
+| Collaborators | `/about-us/team/collaborators` | `collaborators` | #349 |
+| Code of Conduct | `/about-us/code-of-conduct` | `code-of-conduct` | #347 |
+| Partners | `/about-us/partners` | `partners` | #348 |
+| Become a Partner | `/about-us/partners/become-a-partner` | *missing*: backend #775, #776, #777 | #351 (new, not on old site) |
+| Volunteer | `/about-us/volunteer` | `volunteer` *(new)*: backend #841 | #350 |
+| Celebrate Her | `/about-us/celebrate-her` | `celebrateHer` | #300 (new, not on old site) |
+| Donate | `/about-us/donate` | *missing*: backend #91 | #352 (new, not on old site) |
 | Events | `/events` | `events`, `events/filters` | |
 | Blog (+5 category pages, 30 posts) | — | *missing*: backend #85, #86, #90 | |
 | Jobs | — | *missing*: backend #787 | |
@@ -74,5 +74,6 @@ All programme pages depend on backend **wcc-backend#837** (file fallback). Until
 
 - **CV Clinic, Mock Interview, Leetcode:** the backend has content for these but the old site doesn't. Separate pages, or part of Interview Preparation?
 - **`verify.html`:** what is it used for, and does it need migrating?
+- **Donate and Become a Partner:** these don't exist on the old site. Are they required before archiving it, or can they come later?
 - **Blog:** where do the 30 existing posts live (CMS database, markdown in repo, external platform)?
 - **Backend #499** (list all programmes): `GET /api/cms/v1/programmes` already exists. Can it be closed?

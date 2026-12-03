@@ -56,7 +56,7 @@ All programme pages depend on backend **wcc-backend#837** (file fallback). Until
 
 New features with placeholder routes in the frontend, tracked separately:
 - Become a Partner: `/about-us/partners/become-a-partner` (frontend #351; backend #775, #776, #777; board Epic `Website: Partership`)
-- Donate: `/about-us/donate` (frontend #352; backend #91)
+- Donate: `/about-us/donate` (frontend #352; backend #91; board Epic `Website: Partership`)
 
 ## Definition of Done for a page
 

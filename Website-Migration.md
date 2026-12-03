@@ -41,7 +41,7 @@ Goal: move every page of the old website ([womencodingcommunity.com](https://www
 | Speaking Club | `/programmes/speaking-club` | `program?type=SPEAKING_CLUB` | [FE #344](https://github.com/Women-Coding-Community/wcc-frontend/issues/344) |
 | Machine Learning | `/programmes/machine-learning` *(new route)* | `program?type=MACHINE_LEARNING` | [FE #345](https://github.com/Women-Coding-Community/wcc-frontend/issues/345) |
 | About Us | `/about-us` | `about` | [FE #46](https://github.com/Women-Coding-Community/wcc-frontend/issues/46) |
-| Team | `/about-us/team` | `team` | page exists (cards only, no hero/breadcrumbs); **menu still links to the old site** |
+| Team | `/about-us/team` | `team` | [FE #356](https://github.com/Women-Coding-Community/wcc-frontend/issues/356): page exists, needs layout + menu link |
 | Collaborators | `/about-us/team/collaborators` | `collaborators` | [FE #349](https://github.com/Women-Coding-Community/wcc-frontend/issues/349) |
 | Code of Conduct | `/about-us/code-of-conduct` | `code-of-conduct` | [FE #347](https://github.com/Women-Coding-Community/wcc-frontend/issues/347) |
 | Partners | `/about-us/partners` | `partners` | [FE #348](https://github.com/Women-Coding-Community/wcc-frontend/issues/348) |
@@ -67,6 +67,7 @@ New features with placeholder routes in the frontend, tracked separately:
 - Breadcrumbs, title and Hero match Figma (shared `PageLayout`, [FE #338](https://github.com/Women-Coding-Community/wcc-frontend/issues/338))
 - Jest tests with mock API data and with the fallback
 - Works on mobile
+- Footer comes from the shared layout ([FE #354](https://github.com/Women-Coding-Community/wcc-frontend/issues/354)), so pages don't render it themselves
 - Compared with the old website page; any missing content is noted in the issue
 - **Menu link switched** from the old website to the new route in `src/utils/staticContent.ts` (`headerSetup`). A page only counts as migrated once the menu points to it.
 

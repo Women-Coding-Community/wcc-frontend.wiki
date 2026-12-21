@@ -22,8 +22,10 @@ Goal: move every page of the old website ([womencodingcommunity.com](https://www
 | 1 | Landing page | [Page: Landing Page](https://github.com/Women-Coding-Community/wcc-frontend/milestone/4) | [milestone](https://github.com/Women-Coding-Community/wcc-frontend/milestone/4) |
 | 2 | Programmes | [2 - Pages: Programmes](https://github.com/Women-Coding-Community/wcc-frontend/milestone/6) | **[FE #346](https://github.com/Women-Coding-Community/wcc-frontend/issues/346)** |
 | 3 | About Us | [3 - Pages: About Us](https://github.com/Women-Coding-Community/wcc-frontend/milestone/5) | **[FE #353](https://github.com/Women-Coding-Community/wcc-frontend/issues/353)** |
-| 4 | Events | [4 - Pages: Events](https://github.com/Women-Coding-Community/wcc-frontend/milestone/7) | *to be created* |
-| 5 | Blog, Jobs, others | [5 - Pages: Blog](https://github.com/Women-Coding-Community/wcc-frontend/milestone/8) | *to be created* |
+| 4 | Events | [4 - Pages: Events](https://github.com/Women-Coding-Community/wcc-frontend/milestone/7) | **[FE #374](https://github.com/Women-Coding-Community/wcc-frontend/issues/374)** |
+| 5 | Blog, Jobs, others | [5 - Pages: Blog](https://github.com/Women-Coding-Community/wcc-frontend/milestone/8) | **[FE #378](https://github.com/Women-Coding-Community/wcc-frontend/issues/378)** (blog) |
+| 6 | Home page switch and cut-over (SEO, redirects, certificates, domain) | [5 - Pages: Blog](https://github.com/Women-Coding-Community/wcc-frontend/milestone/8) | **[FE #385](https://github.com/Women-Coding-Community/wcc-frontend/issues/385)** |
+| – | Admin portal: manage website content | [backend: Old Website Deprecation](https://github.com/Women-Coding-Community/wcc-backend/milestone/3) | **[BE #910](https://github.com/Women-Coding-Community/wcc-backend/issues/910)** |
 
 ## Page mapping
 
@@ -31,7 +33,7 @@ Goal: move every page of the old website ([womencodingcommunity.com](https://www
 
 | Old site page | New route | Backend endpoint (`/api/cms/v1`) | Notes |
 |---|---|---|---|
-| Home | `/` | `landingPage`, `footer` | |
+| Home | `/` | `landingPage`, `footer` | [FE #379](https://github.com/Women-Coding-Community/wcc-frontend/issues/379): compare and switch the menu |
 | Mentorship (8 pages) | `/mentorship/*` | `mentorship/*` | migrated (menu uses the new routes) |
 | Programmes menu | `/programmes` | `programmes` | [FE #339](https://github.com/Women-Coding-Community/wcc-frontend/issues/339) |
 | Book Club | `/programmes/book-club` | `program?type=BOOK_CLUB` | [FE #340](https://github.com/Women-Coding-Community/wcc-frontend/issues/340) |
@@ -47,25 +49,29 @@ Goal: move every page of the old website ([womencodingcommunity.com](https://www
 | Partners | `/about-us/partners` | `partners` | [FE #348](https://github.com/Women-Coding-Community/wcc-frontend/issues/348) |
 | Volunteer | `/about-us/volunteer` | `volunteer` *(new)*: [BE #841](https://github.com/Women-Coding-Community/wcc-backend/issues/841) | [FE #350](https://github.com/Women-Coding-Community/wcc-frontend/issues/350) |
 | Celebrate Her | `/about-us/celebrate-her` | `celebrateHer` | [FE #300](https://github.com/Women-Coding-Community/wcc-frontend/issues/300) (new, not on old site) |
-| Events | `/events` | `events`, `events/filters` | |
-| Blog (+5 category pages, 30 posts) | — | *missing*: [BE #85](https://github.com/Women-Coding-Community/wcc-backend/issues/85), [BE #86](https://github.com/Women-Coding-Community/wcc-backend/issues/86), [BE #90](https://github.com/Women-Coding-Community/wcc-backend/issues/90) | |
+| Events | `/events` | `events`, `events/filters` | [FE #371](https://github.com/Women-Coding-Community/wcc-frontend/issues/371) |
+| Blog (+5 category pages, 30 posts) | `/blog`, `/blog/[slug]`, `/blog/category/[category]` *(new routes)* | *missing*: [BE #900](https://github.com/Women-Coding-Community/wcc-backend/issues/900), [BE #85](https://github.com/Women-Coding-Community/wcc-backend/issues/85), [BE #86](https://github.com/Women-Coding-Community/wcc-backend/issues/86), [BE #90](https://github.com/Women-Coding-Community/wcc-backend/issues/90) | [FE #375](https://github.com/Women-Coding-Community/wcc-frontend/issues/375), [FE #376](https://github.com/Women-Coding-Community/wcc-frontend/issues/376), [FE #377](https://github.com/Women-Coding-Community/wcc-frontend/issues/377) |
 | Jobs | — | *missing*: [BE #787](https://github.com/Women-Coding-Community/wcc-backend/issues/787) | |
-| `verify.html` | — | — | decision needed |
+| `verify.html` | `/verify` *(new route)* | *missing*: [BE #912](https://github.com/Women-Coding-Community/wcc-backend/issues/912) | [FE #384](https://github.com/Women-Coding-Community/wcc-frontend/issues/384): certificate QR codes link here |
 
-All programme pages depend on **[BE #837](https://github.com/Women-Coding-Community/wcc-backend/issues/837)** (file fallback). Until it's merged, `program?type=` returns 404 on an empty database.
+All programme pages depend on **[BE #837](https://github.com/Women-Coding-Community/wcc-backend/issues/837)** (programme pages saved in the database). Until it's merged, `program?type=` returns 404 on an empty database.
 
 ### Not part of the migration
 
-New features with placeholder routes in the frontend, tracked separately:
+New features, each in its own milestone, to do after the migration:
+- **Events management**: admin screens for events ([BE #908](https://github.com/Women-Coding-Community/wcc-backend/issues/908)), event files ([BE #87](https://github.com/Women-Coding-Community/wcc-backend/issues/87)), filters on `/events` ([FE #372](https://github.com/Women-Coding-Community/wcc-frontend/issues/372)). Milestone *Events Management*
+- **Blog management**: admin screens for blog posts ([BE #909](https://github.com/Women-Coding-Community/wcc-backend/issues/909)). Milestone *Blog Management*
+- **Jobs**: job board ([BE #787](https://github.com/Women-Coding-Community/wcc-backend/issues/787)). Milestone *Jobs*
+- **Partnerships**: below. Milestone *Partnerships*
 - Become a Partner: `/about-us/partners/become-a-partner` ([FE #351](https://github.com/Women-Coding-Community/wcc-frontend/issues/351); [BE #775](https://github.com/Women-Coding-Community/wcc-backend/issues/775), [BE #776](https://github.com/Women-Coding-Community/wcc-backend/issues/776), [BE #777](https://github.com/Women-Coding-Community/wcc-backend/issues/777); board Epic `Website: Partership`)
 - Donate: `/about-us/donate` ([FE #352](https://github.com/Women-Coding-Community/wcc-frontend/issues/352); [BE #91](https://github.com/Women-Coding-Community/wcc-backend/issues/91); board Epic `Website: Partership`)
 
 ## Definition of Done for a page
 
 - Uses `getServerSideProps` + `fetchData(...)` (example: `src/pages/about-us/team/index.tsx`)
-- Falls back to static JSON when the backend is unreachable: never a 500 page
+- **No static fallbacks**, in the frontend or the backend: when the API fails, the page shows an error state and never crashes. Every page must be saved in the database ([BE #917](https://github.com/Women-Coding-Community/wcc-backend/issues/917))
 - Breadcrumbs, title and Hero match Figma (shared `PageLayout`, [FE #338](https://github.com/Women-Coding-Community/wcc-frontend/issues/338))
-- Jest tests with mock API data and with the fallback
+- Jest tests with mock API data and with an API failure
 - Works on mobile
 - Footer comes from the shared layout ([FE #354](https://github.com/Women-Coding-Community/wcc-frontend/issues/354)), so pages don't render it themselves
 - Compared with the old website page; any missing content is noted in the issue
@@ -78,8 +84,14 @@ New features with placeholder routes in the frontend, tracked separately:
 3. Add it as a **sub-issue** of the section's epic issue (cross-repo is fine).
 4. On the board, set **Epic** = `Website: <section>`.
 
+## Decisions
+
+- **No static fallbacks**, in the frontend or the backend. Pages are saved in the database; a missing page returns 404 and the website shows an error state ([BE #917](https://github.com/Women-Coding-Community/wcc-backend/issues/917), [FE #365](https://github.com/Women-Coding-Community/wcc-frontend/issues/365))
+- **Blog:** posts are stored in the platform database as **Markdown**. Authors keep writing in Google Docs; the import creates a draft that a leader reviews and publishes ([FE #378](https://github.com/Women-Coding-Community/wcc-frontend/issues/378))
+- **`verify.html`:** certificate verification. QR codes on issued certificates link to it, so `/verify` must work on the day of the switch ([BE #912](https://github.com/Women-Coding-Community/wcc-backend/issues/912), [FE #384](https://github.com/Women-Coding-Community/wcc-frontend/issues/384))
+- **Who edits website content:** CMS coordinators all pages, the mentorship team the mentorship pages, leaders and evangelists the programme pages ([BE #918](https://github.com/Women-Coding-Community/wcc-backend/issues/918))
+- **Jobs** are not part of the migration
+
 ## Open decisions
 
 - **CV Clinic, Mock Interview, Leetcode:** the backend has content for these but the old site doesn't. Separate pages, or part of Interview Preparation?
-- **`verify.html`:** what is it used for, and does it need migrating?
-- **Blog:** where do the 30 existing posts live (CMS database, markdown in repo, external platform)?
